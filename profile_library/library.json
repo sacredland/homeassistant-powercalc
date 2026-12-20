@@ -1938,6 +1938,61 @@
             "color_temp": 98.5
           },
           "hash": "4e827ea5ed26a735b9e51041797f2795"
+        },
+        {
+          "authors": [
+            {
+              "github": "Dr-Seltsam",
+              "name": "Dr-Seltsam"
+            }
+          ],
+          "calculation_strategy": "lut",
+          "created_at": "2026-12-15T08:52:12Z",
+          "device_specs": {
+            "connectivity": [
+              "zigbee"
+            ],
+            "form_factor": "fixture",
+            "rated_power": 24,
+            "socket": "integrated"
+          },
+          "device_type": "light",
+          "mains_voltage": 230,
+          "measure_description": "Measured with Powercalc Measure",
+          "measure_device": "TP-Link Kasa HS110",
+          "measure_method": "script",
+          "measure_settings": {
+            "DUMMY_LOAD": false,
+            "NUM_LIGHTS": 1,
+            "SAMPLE_COUNT": 1,
+            "SLEEP_TIME": 2.0,
+            "VERSION": "v0.14.3:app"
+          },
+          "name": "Ceiling light L1-350",
+          "product_url": "https://www.aqarahk.com/en/products/light-ceiling-light-l1-350",
+          "standby_power": 0.62,
+          "voltage_range": {
+            "max": 240.28,
+            "min": 234.76
+          },
+          "id": "ZNXDD01LM",
+          "manufacturer": "aqara",
+          "updated_at": "2026-12-17T20:04:13",
+          "max_power": 24.1,
+          "sub_profile_count": 0,
+          "measurement_updated_at": "2026-12-17T20:03:41",
+          "power_range": {
+            "min": 0.54,
+            "max": 24.1
+          },
+          "color_modes": [
+            "color_temp"
+          ],
+          "lut_quality": {
+            "score": 98.0,
+            "color_temp": 98.0
+          },
+          "hash": "74cc706078607f82f314416dd2197882"
         }
       ],
       "device_types": [
@@ -3067,6 +3122,64 @@
             "max": 9.73
           },
           "hash": "523bb8431109363c3ce108f7aafba369"
+        },
+        {
+          "name": "Smart Home Gateway",
+          "description": "Smart home gateway with Zigbee 3.0, DECT ULE, and Matter bridge support",
+          "aliases": [
+            "265"
+          ],
+          "device_type": "network",
+          "discovery_by": "device",
+          "device_specs": {
+            "form_factor": "gateway",
+            "rated_power": 3,
+            "connectivity": [
+              "wifi",
+              "ethernet",
+              "zigbee",
+              "matter",
+              "proprietary"
+            ]
+          },
+          "gtin": [
+            "4023125030123"
+          ],
+          "product_url": "https://fritz.com/en/products/fritz-smart-gateway-20003012",
+          "calculation_strategy": "fixed",
+          "measure_method": "script",
+          "measure_device": "Shelly Plug S Gen3",
+          "measure_description": "measured using the PowerCalc HA app with a resistive dummy load (25W Osram E14 incandescent oven bulb)",
+          "measure_settings": {
+            "DUMMY_LOAD": true,
+            "DUMMY_LOAD_POWER": 25.19,
+            "DUMMY_LOAD_RESISTANCE": 2155.27,
+            "SAMPLE_COUNT": 1,
+            "SLEEP_TIME": 2,
+            "VERSION": "v0.14.3:app"
+          },
+          "mains_voltage": 230,
+          "voltage_range": {
+            "max": 233.8,
+            "min": 232.2
+          },
+          "created_at": "2026-12-19T22:12:18Z",
+          "authors": [
+            {
+              "name": "ps1noob",
+              "github": "ps1noob"
+            }
+          ],
+          "id": "FRITZ!Smart Gateway",
+          "manufacturer": "avm",
+          "updated_at": "2026-12-20T09:52:17",
+          "max_power": 2.35,
+          "sub_profile_count": 0,
+          "power_range": {
+            "min": 2.35,
+            "max": 2.35
+          },
+          "hash": "4ce67ad71b9f1b8768df712655c9b5c7"
         }
       ],
       "device_types": [
@@ -10524,7 +10637,8 @@
           "aliases": [
             "TRADFRI LED driver, 30 w",
             "ICPSHC24-30EU-IL-1/ICPSHC24-10EU-IL-2",
-            "TRADFRI LED driver, 30 w (ICPSHC24-30EU-IL-1/ICPSHC24-10EU-IL-2"
+            "TRADFRI LED driver, 30 w (ICPSHC24-30EU-IL-1/ICPSHC24-10EU-IL-2",
+            "TRADFRI Driver 30W"
           ],
           "calculation_strategy": "linear",
           "created_at": "2025-02-12T13:05:00Z",
@@ -10553,10 +10667,10 @@
           ],
           "id": "ICPSHC24-30EU-IL-1",
           "manufacturer": "ikea",
-          "updated_at": "2026-08-31T12:33:32",
+          "updated_at": "2026-12-20T09:52:12",
           "max_power": 0.35,
           "sub_profile_count": 0,
-          "hash": "1c2612d081b3acf91ce60365a410bdb5"
+          "hash": "83769b7d667ef9f12016ac8b05d97310"
         },
         {
           "aliases": [
@@ -14365,6 +14479,63 @@
             "color_temp": 86.6
           },
           "hash": "3f5e43b05c9933e799e722235d0472e9"
+        },
+        {
+          "authors": [
+            {
+              "github": "deceju",
+              "name": "Layers"
+            }
+          ],
+          "calculation_strategy": "lut",
+          "created_at": "2026-12-14T08:48:19Z",
+          "device_specs": {
+            "rated_power": 14.4,
+            "connectivity": [
+              "zigbee"
+            ]
+          },
+          "device_type": "light",
+          "gtin": [
+            "8718781554484"
+          ],
+          "mains_voltage": 230,
+          "measure_description": "Measured with Powercalc Measure (HA app v0.14.3) using an IKEA INSPELNING smart plug (0.1 W resolution, activePower reporting set to 1 s during the run). 8 m base set with 16 bulbs, no OLS 210 E4 extension. Light controlled through a Philips Hue bridge.",
+          "measure_device": "IKEA INSPELNING smart plug",
+          "measure_device_firmware": "2.4.45",
+          "measure_method": "script",
+          "measure_settings": {
+            "DUMMY_LOAD": false,
+            "NUM_LIGHTS": 1,
+            "SAMPLE_COUNT": 2,
+            "SLEEP_TIME": 3.0,
+            "VERSION": "v0.14.3:app"
+          },
+          "name": "Smart Outdoor Light String",
+          "product_url": "https://innr.com/products/innr-smart-outdoor-light-string",
+          "standby_power": 0.1,
+          "voltage_range": {
+            "max": 236.1,
+            "min": 236.1
+          },
+          "id": "OLS 210",
+          "manufacturer": "innr",
+          "updated_at": "2026-12-15T18:30:56",
+          "max_power": 12.5,
+          "sub_profile_count": 0,
+          "measurement_updated_at": "2026-12-14T20:07:22",
+          "power_range": {
+            "min": 0.1,
+            "max": 12.5
+          },
+          "color_modes": [
+            "brightness"
+          ],
+          "lut_quality": {
+            "score": 99.3,
+            "brightness": 99.3
+          },
+          "hash": "c82fa74e580a711ec86e0cc213449cfc"
         },
         {
           "calculation_strategy": "fixed",
@@ -21929,6 +22100,75 @@
         },
         {
           "aliases": [
+            "Canvas"
+          ],
+          "authors": [
+            {
+              "github": "elmystico",
+              "name": "elmystico"
+            }
+          ],
+          "calculation_strategy": "lut",
+          "created_at": "2026-11-09T12:28:24Z",
+          "description": "Nanoleaf Canvas light panels. The power is calculated per panel and multiplied by the number of panels you enter, counting the control square as one panel.",
+          "device_specs": {
+            "connectivity": [
+              "wifi"
+            ]
+          },
+          "device_type": "light",
+          "fields": {
+            "panel_count": {
+              "label": "Number of Canvas panels (including the control square)",
+              "description": "Count every panel, including the control square.",
+              "selector": {
+                "number": {
+                  "min": 1,
+                  "max": 17,
+                  "step": 1,
+                  "mode": "box"
+                }
+              }
+            }
+          },
+          "mains_voltage": 230,
+          "measure_description": "Measured with Powercalc Measure on two setups using the same controller and one power supply (DSL-24WF-42): the control square alone (1 panel) and 17 panels including the control square. The lookup tables hold the power of one additional panel, (P17 - P1) / 16 at each point; the 1-panel colour temperature grid was interpolated by 1 mired to match the 17-panel grid. Four HS readings at brightness 225 in the 17-panel run were interpolated. The fixed controller draw while on (standby_power_on 1.1 W) is the median of P1 - per-panel power (1.12 W). Standby: 1.6 W with 1 panel and 4.7 W for the whole 17-panel setup, about 0.19 W per additional panel.",
+          "measure_device": "IKEA INSPELNING (Zigbee) for the 1-panel runs and the 17-panel color_temp run, IKEA GRILLPLATS (Matter) for the 17-panel hs run",
+          "measure_method": "script",
+          "measure_settings": {
+            "DUMMY_LOAD": false,
+            "NUM_LIGHTS": 1,
+            "SAMPLE_COUNT": 1,
+            "SLEEP_TIME": 7.0,
+            "VERSION": "v0.14.2:app"
+          },
+          "min_version": "v1.26.0",
+          "multiply_factor": "[[panel_count]]",
+          "name": "Canvas",
+          "standby_power": "{{ 1.6 + ([[panel_count]] - 1) * 0.19375 }}",
+          "standby_power_on": 1.1,
+          "id": "NL29",
+          "manufacturer": "nanoleaf",
+          "updated_at": "2026-12-15T18:30:56",
+          "max_power": 0.999,
+          "sub_profile_count": 0,
+          "measurement_updated_at": "2026-12-15T18:30:32",
+          "power_range": {
+            "min": 0.188,
+            "max": 0.999
+          },
+          "color_modes": [
+            "color_temp",
+            "hs"
+          ],
+          "lut_quality": {
+            "score": 97.2,
+            "color_temp": 97.2
+          },
+          "hash": "b585aa90641d33badf46080c6847ab58"
+        },
+        {
+          "aliases": [
             "Essentials A19/A60",
             "Essentials A19",
             "67"
@@ -23964,6 +24204,45 @@
           "hash": "ecf566d76762d9962b59db2fd5504c9c"
         },
         {
+          "aliases": [
+            "roborock.vacuum.a298"
+          ],
+          "compatible_integrations": [
+            "roborock"
+          ],
+          "authors": [
+            {
+              "github": "sacredland",
+              "name": "JFB"
+            }
+          ],
+          "calculation_strategy": "composite",
+          "created_at": "2026-12-08T19:56:33Z",
+          "device_type": "vacuum_robot",
+          "mains_voltage": 120,
+          "measure_description": "Measured with Powercalc Measure. Charging calibration includes raw measurements from 14% to 100%. Fully charged standby power measured at 3.2 W. Values below 14% are estimated. Drying updated from a separate 5003-sample recording: drying on, washing and dust emptying off; 2215 samples at 100% average 59.05 W; 1629 samples at 64-99% provide combined drying and charging calibration, grouped by battery percentage. Below 64% combined draw is estimated using the 64% mean; during drying, the power sensor may become unavailable when the battery level is unknown, until a valid battery reading returns. One cycle only; automatic held-out validation insufficient; updated profile not runtime validated. Physical model labels confirmed in PR #5298: robot RRE0VPC, dock EWFD68LRR. Original 63.86 W drying value could not be reproduced exactly. Charging-only calibration and all other original operating branches are unchanged.",
+          "measure_device": "TP-Link Tapo P115",
+          "measure_device_firmware": "1.4.3",
+          "measure_method": "script",
+          "measure_settings": {
+            "DUMMY_LOAD": false,
+            "SAMPLE_COUNT": 1,
+            "SLEEP_TIME": 2.0,
+            "VERSION": "v0.14.3:app"
+          },
+          "name": "QX Revo Ultra 2",
+          "voltage_range": {
+            "max": 120.16,
+            "min": 112.86
+          },
+          "id": "RRE0VPC",
+          "manufacturer": "roborock",
+          "updated_at": "2026-12-20T09:55:23",
+          "max_power": null,
+          "sub_profile_count": 0,
+          "hash": "9d969a5ed22948d3a526749af052ca14"
+        },
+        {
           "name": "Saros 10R",
           "aliases": [
             "roborock.vacuum.a144"
@@ -24501,6 +24780,112 @@
           },
           "standby_power": 0.82,
           "hash": "58defc734527330f57f5f8f632e80efc"
+        },
+        {
+          "name": "Multicolor Bulb E27 Gen3",
+          "aliases": [
+            "Shelly Multicolor Bulb Gen3"
+          ],
+          "device_type": "light",
+          "calculation_strategy": "lut",
+          "description": "Smart Wi-Fi RGBW LED bulb with color temperature control",
+          "created_at": "2026-12-13T11:28:15Z",
+          "measure_method": "script",
+          "measure_device": "Shelly Plug S Gen3",
+          "measure_description": "Four runs with the Powercalc Measure app, one per ECO/Bluetooth combination, each covering the color temperature and the HS mode. Every run used a calibrated resistive dummy load (1576.36 ohm, about 33 W at 230 V) whose contribution is subtracted per sample by the measurement tool. Every sub-profile directory carries the LUTs measured in its own configuration. The Wi-Fi repeater function was disabled during all measurements.",
+          "standby_power": 0.77,
+          "device_specs": {
+            "form_factor": "bulb",
+            "socket": "E27",
+            "lumens": 800,
+            "rated_power": 8.5,
+            "connectivity": [
+              "wifi",
+              "bluetooth"
+            ]
+          },
+          "product_url": "https://www.shelly.com/products/shelly-multicolor-bulb-e27-gen3",
+          "gtin": [
+            "3800238073183"
+          ],
+          "authors": [
+            {
+              "name": "Maximilian Kraus",
+              "github": "Maxik933"
+            }
+          ],
+          "mains_voltage": 230,
+          "id": "S3BL-C010007AEU",
+          "manufacturer": "shelly",
+          "updated_at": "2026-12-20T09:55:23",
+          "max_power": 9.56,
+          "sub_profile_count": 4,
+          "measurement_updated_at": "2026-12-20T09:52:04",
+          "power_range": {
+            "min": 0.26,
+            "max": 9.56
+          },
+          "color_modes": [
+            "color_temp",
+            "hs"
+          ],
+          "lut_quality": {
+            "score": 97.9,
+            "color_temp": 97.9
+          },
+          "hash": "aa5209073efe80cb5672f71e0565e1d1"
+        },
+        {
+          "name": "Duo Bulb E27 Gen3",
+          "aliases": [
+            "Shelly Duo Bulb Gen3"
+          ],
+          "device_type": "light",
+          "calculation_strategy": "lut",
+          "created_at": "2026-12-11T16:08:23Z",
+          "measure_method": "script",
+          "measure_device": "Shelly Plug S Gen3",
+          "measure_description": "Four color temperature runs with the Powercalc Measure app, one per ECO/Bluetooth combination. Each run used a calibrated resistive dummy load (1584.13 ohm, about 33.8 W at 230 V) whose contribution is subtracted per sample by the measurement tool. Every sub-profile directory carries the LUT measured in its own configuration. The Wi-Fi repeater function was disabled during all measurements. Firmware 2.2.0.",
+          "standby_power": 0.63,
+          "device_specs": {
+            "form_factor": "bulb",
+            "socket": "E27",
+            "lumens": 800,
+            "rated_power": 8.5,
+            "connectivity": [
+              "wifi",
+              "bluetooth"
+            ]
+          },
+          "product_url": "https://www.shelly.com/products/shelly-duo-bulb-e27-gen3",
+          "gtin": [
+            "3800238073190"
+          ],
+          "authors": [
+            {
+              "name": "Maximilian Kraus",
+              "github": "Maxik933"
+            }
+          ],
+          "mains_voltage": 230,
+          "id": "S3BL-D010009AEU",
+          "manufacturer": "shelly",
+          "updated_at": "2026-12-20T09:55:23",
+          "max_power": 8.58,
+          "sub_profile_count": 4,
+          "measurement_updated_at": "2026-12-20T09:52:00",
+          "power_range": {
+            "min": 0.06,
+            "max": 8.58
+          },
+          "color_modes": [
+            "color_temp"
+          ],
+          "lut_quality": {
+            "score": 97.2,
+            "color_temp": 97.2
+          },
+          "hash": "f3008e0ef032b50b77b6046dc747f80f"
         },
         {
           "aliases": [
@@ -25608,6 +25993,45 @@
           "hash": "0c5580a2cf6a52c113154eb1077cd884"
         },
         {
+          "name": "Gas",
+          "aliases": [
+            "Shelly Gas"
+          ],
+          "description": "Wi-Fi combustible gas sensor",
+          "discovery_by": "device",
+          "device_type": "generic_iot",
+          "device_specs": {
+            "rated_power": 3,
+            "connectivity": [
+              "wifi"
+            ]
+          },
+          "calculation_strategy": "fixed",
+          "measure_method": "manual",
+          "measure_device": "Shelly Plus Plug US",
+          "measure_device_firmware": "1.7.6",
+          "measure_description": "The 2.1 W estimate is based on the LPG variant (WS2CG, firmware 1.14.0) in normal operation at 120 V, with no gas detected, not in alarm. The CNG variant was not measured; Shelly support confirmed (ticket 349488, December 2026) that it also reports SHGS-1 and should draw the same, around 2.1 W. Mean of 25 hours starting 30 minutes after power-up: 2.12 W, range 1.9-2.4 W. The first minutes after power-up read slightly higher (2.3-2.7 W) while the sensor warms up.",
+          "mains_voltage": 120,
+          "created_at": "2026-12-03T00:00:00Z",
+          "product_url": "https://us.shelly.com/products/shelly-gas-lpg-2",
+          "authors": [
+            {
+              "name": "Brian Egge",
+              "github": "brianegge"
+            }
+          ],
+          "id": "SHGS-1",
+          "manufacturer": "shelly",
+          "updated_at": "2026-12-14T20:07:16",
+          "max_power": 2.1,
+          "sub_profile_count": 0,
+          "power_range": {
+            "min": 2.1,
+            "max": 2.1
+          },
+          "hash": "2c97ff4afb81b5f292ce541b1b425357"
+        },
+        {
           "aliases": [
             "Shelly i3"
           ],
@@ -26230,9 +26654,9 @@
       ],
       "device_types": [
         "smart_switch",
+        "light",
         "power_meter",
         "generic_iot",
-        "light",
         "smart_dimmer"
       ]
     },
@@ -41786,6 +42210,95 @@
           "hash": "c3c8b0a1e59cd651db1e2d00b33ca85b"
         },
         {
+          "name": "Tapo C320WS",
+          "device_type": "camera",
+          "compatible_integrations": [
+            "tapo_control"
+          ],
+          "discovery_by": "device",
+          "min_version": "v1.26.0",
+          "authors": [
+            {
+              "github": "sacredland",
+              "name": "JFB"
+            }
+          ],
+          "calculation_strategy": "composite",
+          "fields": {
+            "privacy": {
+              "label": "Privacy switch",
+              "selector": {
+                "entity": {
+                  "domain": "switch"
+                }
+              },
+              "auto_select": {
+                "integration": "tapo_control",
+                "unique_id_pattern": "-privacy$"
+              }
+            },
+            "vision": {
+              "label": "Night vision mode",
+              "selector": {
+                "entity": {
+                  "domain": "select"
+                }
+              },
+              "auto_select": {
+                "integration": "tapo_control",
+                "unique_id_pattern": "-nightvision$"
+              }
+            },
+            "switching": {
+              "label": "Night vision switching",
+              "selector": {
+                "entity": {
+                  "domain": "select"
+                }
+              },
+              "auto_select": {
+                "integration": "tapo_control",
+                "unique_id_pattern": "-nightvisionswitching$"
+              }
+            },
+            "floodlight": {
+              "label": "Timed floodlight",
+              "selector": {
+                "entity": {
+                  "domain": "light"
+                }
+              },
+              "auto_select": {
+                "integration": "tapo_control",
+                "unique_id_pattern": "-floodlight\\(timed\\)$"
+              }
+            },
+            "intensity": {
+              "label": "Spotlight intensity",
+              "selector": {
+                "entity": {
+                  "domain": "number"
+                }
+              },
+              "auto_select": {
+                "integration": "tapo_control",
+                "unique_id_pattern": "-spotlightintensity$"
+              }
+            }
+          },
+          "created_at": "2026-12-11T00:00:00Z",
+          "mains_voltage": 120,
+          "measure_device": "TP-Link Tapo P115",
+          "measure_method": "script",
+          "measure_description": "PowerCalc Measure: 3966 samples across seven recordings, no dummy load for final measurement series, C320WS hardware 2.0, firmware 1.6.6, Frigate disabled. Manual grouping; automated held-out validation did not pass. Runtime tested in PowerCalc v1.27.1: forced day, forced infrared night, forced full color night, full color floodlight levels 1-3, privacy with floodlight off, automatic infrared at night, and floodlight levels 4-5 in all three vision modes. Also observed infrared floodlight 3 in auto. Recording 3 includes all eight original functional settings when grouped by relevant conditions (automatic infrared without recorded sun state; some groups small). Recordings 4-5 both cover color floodlight 4-5 and infrared floodlight 4; infrared floodlight 5 with floodlight on only in recording 5. Smart floodlight 4-5 use color estimates checked against spot P115 readings. Recordings 6-7 both cover forced night infrared floodlight 2 and Smart floodlight 1-2; pooled means, with differing infrared 2 readings between runs. These three additional branches were also runtime tested successfully in Home Assistant (17 planned functional checks across profile revisions). Auto uses sun.sun as a proxy; forced Smart night uses IR estimate. Floodlight state may lag physical lighting; privacy with floodlight on separately grouped. Functional checks are not independent electrical validation.",
+          "id": "C320WS",
+          "manufacturer": "tp-link",
+          "updated_at": "2026-12-14T15:39:24",
+          "max_power": null,
+          "sub_profile_count": 0,
+          "hash": "0ce1a9f3de9646c3da3cdba734911228"
+        },
+        {
           "calculation_strategy": "fixed",
           "created_at": "2025-01-20T10:00:00Z",
           "device_type": "smart_switch",
@@ -43237,6 +43750,44 @@
             "max": 3.8
           },
           "hash": "927c5bc1bcd49792bf063e8180da3719"
+        },
+        {
+          "name": "AC Pro",
+          "aliases": [
+            "U7PG2"
+          ],
+          "discovery_by": "device",
+          "device_type": "network",
+          "device_specs": {
+            "form_factor": "access_point",
+            "rated_power": 9,
+            "connectivity": [
+              "wifi",
+              "ethernet"
+            ]
+          },
+          "calculation_strategy": "fixed",
+          "measure_method": "manual",
+          "measure_device": "NETGEAR smart switch PoE port power",
+          "measure_description": "The 4.3 W is DC power measured at the PoE switch port (802.3af), as reported per port by the switch. It is not mains power and excludes the switch's own conversion loss. It is the average of four units (model U7PG2) on four NETGEAR switch models, measured for 15 to 40 hours each in normal use with 2 to 7 Wi-Fi clients on average: time-weighted means 4.14, 4.18, 4.30 and 4.59 W. All four idle at 3.4-3.9 W with bursts to about 7 W for 7-13% of the time, up to 12.6 W. Three units had the status LED on and one had it off; the LED-off unit read 4.30 W, within the spread of the others.",
+          "created_at": "2026-12-11T00:00:00Z",
+          "product_url": "https://techspecs.ui.com/unifi/wifi/uap-ac-pro",
+          "authors": [
+            {
+              "name": "Brian Egge",
+              "github": "brianegge"
+            }
+          ],
+          "id": "UAP-AC-Pro",
+          "manufacturer": "ubiquiti",
+          "updated_at": "2026-12-12T13:04:08",
+          "max_power": 4.3,
+          "sub_profile_count": 0,
+          "power_range": {
+            "min": 4.3,
+            "max": 4.3
+          },
+          "hash": "82de2b1ce50fdaf621ff0ee715ad5b51"
         }
       ],
       "device_types": [
@@ -44534,6 +45085,62 @@
             "color_temp": 95.6
           },
           "hash": "a2ef68d6a0d0f6bd546749b68060dd11"
+        },
+        {
+          "authors": [
+            {
+              "github": "akashihi",
+              "name": "akashihi"
+            }
+          ],
+          "calculation_strategy": "lut",
+          "created_at": "2026-11-23T15:50:02Z",
+          "device_type": "light",
+          "gtin": [
+            "8719514865211"
+          ],
+          "mains_voltage": 230,
+          "measure_description": "Measured with Powercalc Measure",
+          "measure_device": "Power Strip 4 Gen4",
+          "measure_method": "script",
+          "measure_settings": {
+            "DUMMY_LOAD": false,
+            "NUM_LIGHTS": 1,
+            "SAMPLE_COUNT": 1,
+            "SLEEP_TIME": 2.0,
+            "VERSION": "v0.14.3:app"
+          },
+          "name": "Gradient Light Bars",
+          "product_url": "https://www.wizconnected.com/de-de/p/gradient-lightbars/8719514865211",
+          "standby_power": 0.4,
+          "standby_power_estimated": true,
+          "voltage_range": {
+            "max": 237.5,
+            "min": 229.0
+          },
+          "aliases": [
+            "DMORGB"
+          ],
+          "id": "929004732301",
+          "manufacturer": "wiz",
+          "updated_at": "2026-12-20T09:55:23",
+          "max_power": 7.1,
+          "sub_profile_count": 0,
+          "measurement_updated_at": "2026-12-17T20:04:08",
+          "power_range": {
+            "min": 1.08,
+            "max": 7.1
+          },
+          "color_modes": [
+            "color_temp",
+            "effect",
+            "hs"
+          ],
+          "lut_quality": {
+            "score": 96.3,
+            "color_temp": 96.3
+          },
+          "hash": "3436a016f7a169992b0602ec1dfd5227"
         },
         {
           "calculation_strategy": "lut",
